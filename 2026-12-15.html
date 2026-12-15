@@ -122,37 +122,89 @@
       margin-bottom: 20px;
     }
 
-    .script-pair {
+    section.card h3 {
+      font-size: 1.12rem;
+      color: #0f172a;
+      margin: 20px 0 12px;
+      padding-left: 10px;
+      border-left: 4px solid var(--accent);
+    }
+
+    .script-full-box {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 16px;
+    }
+
+    .script-line {
+      padding: 10px 0;
+      border-bottom: 1px dashed #cbd5e1;
+    }
+
+    .script-line:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .script-line:first-child {
+      padding-top: 0;
+    }
+
+    .en-text {
+      font-size: 1.06rem;
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 3px;
+    }
+
+    .ko-text {
+      font-size: 0.95rem;
+      color: #475569;
+    }
+
+    .dialogue-box {
+      background: var(--accent-light);
+      border: 1px solid #ccfbf1;
+      border-radius: 12px;
+      padding: 20px;
+    }
+
+    .dialogue-line {
+      margin-bottom: 10px;
+    }
+
+    .dialogue-line:last-child {
+      margin-bottom: 0;
+    }
+
+    .speaker {
+      display: inline-block;
+      font-weight: 800;
+      color: var(--accent);
+      margin-right: 6px;
+    }
+
+    .lecture-pair {
       border: 1px solid var(--border);
       border-radius: 12px;
       padding: 18px 20px;
       margin-bottom: 16px;
-      background: #fafbfc;
+      background: #ffffff;
     }
 
-    .script-en {
-      font-size: 1.06rem;
+    .lecture-en {
+      font-size: 1.03rem;
       font-weight: 700;
-      color: #0f172a;
+      color: var(--primary);
       margin-bottom: 6px;
     }
 
-    .script-ko {
-      font-size: 0.95rem;
-      color: #475569;
-      margin-bottom: 10px;
-      padding-bottom: 10px;
-      border-bottom: 1px dashed #cbd5e1;
-    }
-
-    .script-lecture {
-      font-size: 0.92rem;
-      color: #1e293b;
-    }
-
-    .script-lecture ul {
+    .lecture-body ul {
       margin-left: 18px;
       margin-top: 4px;
+      font-size: 0.94rem;
     }
 
     .qa-item {
@@ -284,82 +336,163 @@
     <header>
       <div class="badge">입트영 &amp; OPIc AL 완벽 마스터 노트 · 2026-12-15</div>
       <h1>The Stress of Double Parking (이중 주차의 스트레스)</h1>
-      <p>전체 영어 스크립트 &amp; 한국어 해석 + 문장별 강의 해설 + 모든 Q&amp;A (Q1~Q14) + 강세·억양 + 실전 영작 퀴즈 총망라</p>
+      <p>① 방송 원문 스크립트(Main Talk &amp; Dialogue) &amp; 한국어 해석 → ② 문장별 핵심 강의 → ③ 모든 Q&amp;A (Q1~Q14) → ④ 강세·억양 &amp; 실전 영작 퀴즈</p>
     </header>
 
     <nav class="toc">
       <h2>목차 (Table of Contents)</h2>
       <ul>
-        <li><a href="#sec-script">1. 전체 스크립트, 해석 &amp; 문장별 핵심 강의</a></li>
-        <li><a href="#sec-qa1">2. Q&amp;A 총정리 Part 1: 기초 품사 · 시제 · 수식 (Q1~Q3)</a></li>
-        <li><a href="#sec-qa2">3. Q&amp;A 총정리 Part 2: 간접의문문 &amp; 시제 뉘앙스 (Q4~Q6)</a></li>
-        <li><a href="#sec-qa3">4. Q&amp;A 총정리 Part 3: 공공기관 어휘 &amp; 금액·화폐 (Q7~Q9)</a></li>
-        <li><a href="#sec-qa4">5. Q&amp;A 총정리 Part 4: 결론 문장 · 구동사 · 5형식 보어 (Q10~Q14)</a></li>
-        <li><a href="#sec-stress">6. 원어민 강세 &amp; 억양 리듬 가이드</a></li>
-        <li><a href="#sec-quiz">7. OPIc AL 만능 패턴 &amp; 실전 영작 퀴즈 채점</a></li>
+        <li><a href="#sec-original-script">1. 오늘의 방송 원문 스크립트 &amp; 한국어 해석 (Main Talk &amp; Dialogue)</a></li>
+        <li><a href="#sec-lecture">2. 문장별 핵심 문형·어휘 강의 해설</a></li>
+        <li><a href="#sec-qa1">3. Q&amp;A 총정리 Part 1: 기초 품사 · 시제 · 수식 (Q1~Q3)</a></li>
+        <li><a href="#sec-qa2">4. Q&amp;A 총정리 Part 2: 간접의문문 &amp; 시제 뉘앙스 (Q4~Q6)</a></li>
+        <li><a href="#sec-qa3">5. Q&amp;A 총정리 Part 3: 공공기관 어휘 &amp; 금액·화폐 (Q7~Q9)</a></li>
+        <li><a href="#sec-qa4">6. Q&amp;A 총정리 Part 4: 결론 문장 · 구동사 · 5형식 보어 (Q10~Q14)</a></li>
+        <li><a href="#sec-stress">7. 원어민 강세 &amp; 억양 리듬 가이드</a></li>
+        <li><a href="#sec-quiz">8. OPIc AL 만능 패턴 &amp; 실전 영작 퀴즈 채점</a></li>
       </ul>
     </nav>
 
-    <!-- SECTION 1: FULL SCRIPT & LECTURE -->
-    <section class="card" id="sec-script">
-      <h2>1. 전체 스크립트, 해석 &amp; 문장별 핵심 강의</h2>
+    <!-- SECTION 1: ORIGINAL FULL SCRIPT & TRANSLATION FIRST! -->
+    <section class="card" id="sec-original-script">
+      <h2>1. 오늘의 방송 원문 스크립트 &amp; 한국어 해석 (2026.12.15)</h2>
 
-      <div class="script-pair">
-        <div class="script-en">1. When we arrive home late at night, there are often no parking spaces left, so we have to double park.</div>
-        <div class="script-ko">밤늦게 집에 도착하면 남은 주차 공간이 없는 경우가 많아서 이중 주차를 해야 합니다.</div>
-        <div class="script-lecture">
-          <strong>[문장 강의 포인트]</strong>
+      <h3>Main Talk (본문 스크립트)</h3>
+      <div class="script-full-box">
+        <div class="script-line">
+          <div class="en-text">My daughter gave birth to a baby girl not long ago.</div>
+          <div class="ko-text">딸이 얼마 전에 예쁜 여자아이를 출산했다.</div>
+        </div>
+        <div class="script-line">
+          <div class="en-text">My wife and I go to our daughter's house, which isn't too far away, two or three times a week to see our granddaughter.</div>
+          <div class="ko-text">아내와 나는 손녀를 보러 그리 멀지 않은 딸의 집에 일주일에 두세 번 간다.</div>
+        </div>
+        <div class="script-line">
+          <div class="en-text">My daughter lives in a house with her in-laws.</div>
+          <div class="ko-text">딸은 시부모님과 함께 주택에서 살고 있다.</div>
+        </div>
+        <div class="script-line">
+          <div class="en-text">I usually park in the public parking lot next to the entrance.</div>
+          <div class="ko-text">나는 보통 입구 옆 공영 주차장에 주차한다.</div>
+        </div>
+        <div class="script-line">
+          <div class="en-text">But when we arrive around 10 a.m., the parking lot is often already full.</div>
+          <div class="ko-text">하지만 오전 10시쯤 도착하면 주차장이 이미 만차인 경우가 많다.</div>
+        </div>
+        <div class="script-line">
+          <div class="en-text">So, we have no choice but to double park.</div>
+          <div class="ko-text">그래서 어쩔 수 없이 이중 주차를 하게 된다.</div>
+        </div>
+        <div class="script-line">
+          <div class="en-text">Our granddaughter sleeps a lot because she is still very young, so I keep my phone on silent.</div>
+          <div class="ko-text">손녀가 아직 아주 어려서 잠을 많이 자기 때문에 나는 휴대폰을 무음으로 해 둔다.</div>
+        </div>
+        <div class="script-line">
+          <div class="en-text">I'm always worried that I might miss a call asking me to move my car.</div>
+          <div class="ko-text">차를 빼 달라는 전화를 놓칠까 봐 항상 걱정이다.</div>
+        </div>
+        <div class="script-line">
+          <div class="en-text">I've been thinking about ways to solve the problem.</div>
+          <div class="ko-text">이 문제를 해결할 방법을 계속 고민해 왔다.</div>
+        </div>
+        <div class="script-line">
+          <div class="en-text">I considered leaving a note on the car saying what time I would be leaving.</div>
+          <div class="ko-text">몇 시에 나갈 예정인지 적은 메모를 차에 남겨 둘까도 생각해 봤다.</div>
+        </div>
+        <div class="script-line">
+          <div class="en-text">I also considered using the district office's parking app.</div>
+          <div class="ko-text">구청 주차 앱을 사용하는 것도 고려해 봤다.</div>
+        </div>
+        <div class="script-line">
+          <div class="en-text">I hear that parking fines amount to hundreds of billions of won each year.</div>
+          <div class="ko-text">듣기로는 매년 주차 과태료가 수천억 원에 달한다고 한다.</div>
+        </div>
+        <div class="script-line">
+          <div class="en-text">It also makes me think that we should think more about a fundamental solution that allows everyone to park without having to worry, instead of simply issuing fines.</div>
+          <div class="ko-text">단순히 과태료만 부과하기보다, 모두가 걱정 없이 주차할 수 있게 해 주는 근본적인 해결책을 더 고민해야 한다는 생각도 든다.</div>
+        </div>
+      </div>
+
+      <h3>Dialogue Practice (대화문 스크립트)</h3>
+      <div class="dialogue-box">
+        <div class="dialogue-line">
+          <div class="en-text"><span class="speaker">A:</span> Honey, there aren't any parking spaces.</div>
+          <div class="ko-text">여보, 주차 공간이 하나도 없네.</div>
+        </div>
+        <div class="dialogue-line">
+          <div class="en-text"><span class="speaker">B:</span> I guess we'll just have to double park again.</div>
+          <div class="ko-text">또 그냥 이중 주차를 해야 할 것 같아.</div>
+        </div>
+        <div class="dialogue-line">
+          <div class="en-text"><span class="speaker">A:</span> I'm worried someone will call us.</div>
+          <div class="ko-text">누가 전화할까 봐 걱정돼.</div>
+        </div>
+        <div class="dialogue-line">
+          <div class="en-text"><span class="speaker">B:</span> I know. Let's keep the sound on on our phones.</div>
+          <div class="ko-text">맞아. 휴대폰 소리 켜 두자.</div>
+        </div>
+        <div class="dialogue-line">
+          <div class="en-text"><span class="speaker">A:</span> Should we at least leave a note on the windshield?</div>
+          <div class="ko-text">최소한 앞유리에 메모라도 남겨 둘까?</div>
+        </div>
+        <div class="dialogue-line">
+          <div class="en-text"><span class="speaker">B:</span> That's a good idea. Let's jot down what time we'll be leaving.</div>
+          <div class="ko-text">좋은 생각이야. 몇 시에 나갈지 적어 두자.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: LECTURE ANALYSIS -->
+    <section class="card" id="sec-lecture">
+      <h2>2. 문장별 핵심 문형·어휘 강의 해설</h2>
+
+      <div class="lecture-pair">
+        <div class="lecture-en">① My daughter gave birth to a baby girl not long ago. / ... lives in a house with her in-laws.</div>
+        <div class="lecture-body">
           <ul>
-            <li><code>When we arrive...</code> (현재 시제): 과거 1회가 아닌 평소 반복되는 습관·일상 표현.</li>
-            <li><code>no parking spaces left</code>: '남아 있는' 주차 공간이 하나도 없다 (<code>left</code> = 과거분사 후치수식).</li>
+            <li><code>give birth to + [아이]</code>: ~를 출산하다, 낳다.</li>
+            <li><code>in-laws</code>: 시부모님 또는 처가 식구들 (법적 혼인으로 맺어진 가족).</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="lecture-pair">
+        <div class="lecture-en">② But when we arrive around 10 a.m., the parking lot is often already full. So, we have no choice but to double park.</div>
+        <div class="lecture-body">
+          <ul>
+            <li><code>When we arrive...</code> (현재 시제): 과거 1회가 아닌 매주 반복되는 일상·습관 표현.</li>
+            <li><code>have no choice but to + [동사원형]</code>: 어쩔 수 없이 ~하다.</li>
             <li><code>double park</code> (동사): 이중 주차하다 (명사형은 <code>double parking</code>).</li>
           </ul>
         </div>
       </div>
 
-      <div class="script-pair">
-        <div class="script-en">2. Because of this, I always worry that I might get a call early in the morning asking me to move my car.</div>
-        <div class="script-ko">이 때문에 나는 이른 아침에 차를 빼달라는 전화를 받을까 봐 항상 걱정합니다.</div>
-        <div class="script-lecture">
-          <strong>[문장 강의 포인트]</strong>
+      <div class="lecture-pair">
+        <div class="lecture-en">③ ... so I keep my phone on silent. / I'm always worried that I might miss a call asking me to move my car.</div>
+        <div class="lecture-body">
           <ul>
+            <li><code>keep my phone on silent</code>: 휴대폰을 무음 상태로 해 두다 (5형식 상태 유지).</li>
             <li><code>worry that I might + 동사원형</code>: "혹시라도 ~할까 봐 전전긍긍하다" (불안감·가능성 강조).</li>
             <li><code>a call asking me to move my car</code>: 현재분사(<code>asking</code>) 후치수식 + <code>ask + 목적어 + to부정사</code> (~에게 ~해달라고 요청하다).</li>
           </ul>
         </div>
       </div>
 
-      <div class="script-pair">
-        <div class="script-en">3. To avoid this stress, I once considered leaving a note on the car saying what time I would be leaving.</div>
-        <div class="script-ko">이러한 스트레스를 피하기 위해, 나는 한때 몇 시에 차를 뺄 것인지를 적은 메모를 차에 남겨둘까 고민해 본 적이 있습니다.</div>
-        <div class="script-lecture">
-          <strong>[문장 강의 포인트]</strong>
+      <div class="lecture-pair">
+        <div class="lecture-en">④ I considered leaving a note on the car saying what time I would be leaving. / I also considered using the district office's parking app.</div>
+        <div class="lecture-body">
           <ul>
-            <li><code>To avoid this stress</code>: 목적을 나타내는 to부정사 부사적 용법 ("~하기 위해").</li>
-            <li><code>considered leaving</code>: <code>consider</code>는 목적어로 동명사(<code>~ing</code>)만 취함.</li>
+            <li><code>consider + [동명사 ~ing]</code>: <code>consider</code>는 목적어로 동명사(<code>leaving</code>, <code>using</code>)만 취함.</li>
             <li><code>a note on the car saying...</code>: 메모에 '~라고 적혀 있는' (현재분사 후치수식).</li>
             <li><code>what time I would be leaving</code>: 간접의문문 평서문 어순(<code>의문사 + 주어 + 동사</code>) + 과거 시제 일치(<code>will</code> → <code>would</code>) + 부드러운 예정(<code>be ~ing</code>).</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="script-pair">
-        <div class="script-en">4. I also considered using the district office's parking app.</div>
-        <div class="script-ko">나는 또한 구청의 주차 앱을 사용하는 것도 고려해 보았습니다.</div>
-        <div class="script-lecture">
-          <strong>[문장 강의 포인트]</strong>
-          <ul>
             <li><code>district office</code>: 구청 (공식 행정구역 '구(區)' 업무를 보는 관청).</li>
-            <li><code>parking app</code>: 거주자 우선 주차 공유 앱 또는 불법 주정차 단속 알림 앱.</li>
           </ul>
         </div>
       </div>
 
-      <div class="script-pair">
-        <div class="script-en">5. I heard that parking fines amount to hundreds of billions of won.</div>
-        <div class="script-ko">나는 주차 과태료가 수천억 원에 달한다고 들었습니다.</div>
-        <div class="script-lecture">
-          <strong>[문장 강의 포인트]</strong>
+      <div class="lecture-pair">
+        <div class="lecture-en">⑤ I hear that parking fines amount to hundreds of billions of won each year.</div>
+        <div class="lecture-body">
           <ul>
             <li><code>parking fines</code>: 주차 과태료 / 벌금 (복수 주어).</li>
             <li><code>amount to + [금액/수량]</code>: "(총액·합계가) ~에 달하다".</li>
@@ -368,44 +501,40 @@
         </div>
       </div>
 
-      <div class="script-pair">
-        <div class="script-en">6. It also makes me think that we should think more about fundamental solutions that allow everyone to park without having to worry, instead of simply issuing fines.</div>
-        <div class="script-ko">또한 그것은 단순히 과태료를 부과하는 대신, 모두가 걱정할 필요 없이 주차할 수 있게 해주는 근본적인 해결책에 대해 우리가 더 많이 고민해야 한다는 생각이 들게 합니다.</div>
-        <div class="script-lecture">
-          <strong>[문장 강의 포인트]</strong>
+      <div class="lecture-pair">
+        <div class="lecture-en">⑥ It also makes me think that we should think more about a fundamental solution that allows everyone to park without having to worry, instead of simply issuing fines.</div>
+        <div class="lecture-body">
           <ul>
             <li><code>It also makes me think that ~</code>: 사역동사 5형식(<code>make + 목적어 + 동사원형</code>) 결론 도출 패턴.</li>
-            <li><code>fundamental solutions</code>: 근본적인 해결책.</li>
-            <li><code>that allow everyone to park without having to worry</code>: <code>allow + 목적어 + to부정사</code> + "걱정해야만 하는 부담 없이(<code>without having to worry</code>)".</li>
+            <li><code>a fundamental solution that allows everyone to park without having to worry</code>: 단수 선행사(<code>a fundamental solution</code>) 수 일치 동사 <code>allows</code> + <code>allow + 목적어 + to부정사</code> + "걱정해야만 하는 부담 없이(<code>without having to worry</code>)".</li>
             <li><code>instead of simply issuing fines</code>: 단순히 과태료를 발부하는 대신 (<code>issue fines</code> = 행정적 고지서 발부).</li>
           </ul>
         </div>
       </div>
 
-      <div class="script-pair">
-        <div class="script-en">7. Let's keep the sound on on our phones.</div>
-        <div class="script-ko">우리 휴대폰 벨소리(소리)를 켜 둡시다!</div>
-        <div class="script-lecture">
-          <strong>[문장 강의 포인트]</strong>
+      <div class="lecture-pair">
+        <div class="lecture-en">⑦ Let's keep the sound on on our phones. / Should we at least leave a note on the windshield? / Let's jot down what time we'll be leaving.</div>
+        <div class="lecture-body">
           <ul>
-            <li>5형식 구조: <code>keep</code>(동사) + <code>the sound</code>(목적어) + <code>on</code>(목적격 보어: 켜진 상태의 필수 부사) + <code>on our phones</code>(전치사구: 휴대폰에서).</li>
-            <li>차 빼달라는 전화를 놓치지 않도록 무음·진동 대신 소리를 켜 두자는 마무리 당부 표현.</li>
+            <li><code>keep the sound on on our phones</code>: 5형식(<code>keep + 목적어 + 부사 보어 on</code>) + 전자기기 전치사구(<code>on our phones</code>).</li>
+            <li><code>leave a note on the windshield</code>: 자동차 앞유리에 메모를 남겨두다.</li>
+            <li><code>jot down</code>: (잊기 전에) 재빨리 간단히 받아 적다.</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 2: Q1 ~ Q3 -->
+    <!-- SECTION 3: Q1 ~ Q3 -->
     <section class="card" id="sec-qa1">
-      <h2>2. Q&amp;A 총정리 Part 1: 기초 품사 · 시제 · 수식 (Q1 ~ Q3)</h2>
+      <h2>3. Q&amp;A 총정리 Part 1: 기초 품사 · 시제 · 수식 (Q1 ~ Q3)</h2>
 
       <div class="qa-item">
-        <div class="q-title">Q1. <code>double park</code>와 <code>double parking</code>의 품사 차이와 <code>When we arrive...</code> 현재 시제의 의미는?</div>
+        <div class="q-title">Q1. <code>double park</code>와 <code>double parking</code>의 품사 차이와 <code>When we arrive around 10 a.m....</code> 현재 시제의 의미는?</div>
         <div class="a-body">
           <ul>
             <li><strong><code>double park</code> (동사):</strong> "이중 주차하다" (예: <code>We have to double park.</code>)</li>
             <li><strong><code>double parking</code> (명사/동명사):</strong> "이중 주차" (예: <code>The Stress of Double Parking</code>)</li>
-            <li><strong>현재 시제 (<code>When we arrive...</code>):</strong> 과거에 딱 한 번 겪은 일이 아니라, <strong>"평소에 집에 도착할 때마다 반복되는 습관·일상"</strong>을 나타낼 때 현재 시제를 사용합니다.</li>
+            <li><strong>현재 시제 (<code>When we arrive...</code>):</strong> 과거에 딱 한 번 겪은 일이 아니라, <strong>"평소에 일주일에 두세 번 딸 집에 도착할 때마다 반복되는 습관·일상"</strong>을 나타낼 때 현재 시제를 사용합니다. (<code>often already full</code> = 종종 이미 만차인 상태)</li>
           </ul>
         </div>
       </div>
@@ -449,9 +578,9 @@
       </div>
     </section>
 
-    <!-- SECTION 3: Q4 ~ Q6 -->
+    <!-- SECTION 4: Q4 ~ Q6 -->
     <section class="card" id="sec-qa2">
-      <h2>3. Q&amp;A 총정리 Part 2: 간접의문문 &amp; 시제 뉘앙스 (Q4 ~ Q6)</h2>
+      <h2>4. Q&amp;A 총정리 Part 2: 간접의문문 &amp; 시제 뉘앙스 (Q4 ~ Q6)</h2>
 
       <div class="qa-item">
         <div class="q-title">Q4. 간접의문문이 <code>what time I would be leaving</code>이면 직접의문문은 무엇인가?</div>
@@ -531,9 +660,9 @@
       </div>
     </section>
 
-    <!-- SECTION 4: Q7 ~ Q9 -->
+    <!-- SECTION 5: Q7 ~ Q9 -->
     <section class="card" id="sec-qa3">
-      <h2>4. Q&amp;A 총정리 Part 3: 공공기관 어휘 &amp; 금액·화폐 (Q7 ~ Q9)</h2>
+      <h2>5. Q&amp;A 총정리 Part 3: 공공기관 어휘 &amp; 금액·화폐 (Q7 ~ Q9)</h2>
 
       <div class="qa-item">
         <div class="q-title">Q7. <code>district</code>의 단어 뜻과 <code>district office</code>의 의미는?</div>
@@ -548,9 +677,9 @@
       </div>
 
       <div class="qa-item">
-        <div class="q-title">Q8. <code>I heard that parking fines amount to hundreds of billions of won.</code>의 분석은?</div>
+        <div class="q-title">Q8. <code>I hear that parking fines amount to hundreds of billions of won each year.</code>의 분석은?</div>
         <div class="a-body">
-          <p><strong>해석:</strong> "주차 과태료가 수천억 원에 달한다고 들었어요."</p>
+          <p><strong>해석:</strong> "듣기로는 매년 주차 과태료가 수천억 원에 달한다고 한다."</p>
           <ul>
             <li><code>parking fines</code>: 주차 과태료 / 벌금 (<code>fine</code>이 명사로 '벌금·과태료')</li>
             <li><code>amount to + [숫자/금액]</code>: "(총액·합계가) ~에 달하다" (공식 통계·규모를 강조할 때 쓰는 핵심 숙어)</li>
@@ -570,18 +699,18 @@
       </div>
     </section>
 
-    <!-- SECTION 5: Q10 ~ Q14 -->
+    <!-- SECTION 6: Q10 ~ Q14 -->
     <section class="card" id="sec-qa4">
-      <h2>5. Q&amp;A 총정리 Part 4: 결론 문장 · 구동사 · 5형식 보어 (Q10 ~ Q14)</h2>
+      <h2>6. Q&amp;A 총정리 Part 4: 결론 문장 · 구동사 · 5형식 보어 (Q10 ~ Q14)</h2>
 
       <div class="qa-item">
-        <div class="q-title">Q10. 결론 문장 <code>It also makes me think that we should think more about fundamental solutions that allow everyone to park without having to worry, instead of simply issuing fines.</code> 분석</div>
+        <div class="q-title">Q10. 결론 문장 <code>It also makes me think that we should think more about a fundamental solution that allows everyone to park without having to worry, instead of simply issuing fines.</code> 분석</div>
         <div class="a-body">
-          <p><strong>해석:</strong> "또한 그것은 단순히 과태료를 부과하는 대신, 모두가 걱정할 필요 없이 주차할 수 있게 해주는 근본적인 해결책에 대해 우리가 더 많이 고민해야 한다는 생각이 들게 합니다."</p>
+          <p><strong>해석:</strong> "단순히 과태료만 부과하기보다, 모두가 걱정 없이 주차할 수 있게 해 주는 근본적인 해결책을 더 고민해야 한다는 생각도 든다."</p>
           <ul>
             <li><code>It also makes me think that + [S + V]</code>: 사역동사 5형식(<code>make + 목적어 + 동사원형</code>)으로 결론을 도출하는 만능 패턴</li>
-            <li><code>fundamental solutions</code>: 근본적인 해결책 (<code>fundamental</code> = 근본적인, 본질적인)</li>
-            <li><code>that allow everyone to park</code>: 주격 관계대명사절 + <code>allow + 목적어 + to부정사</code> (~가 ~할 수 있게 해주다)</li>
+            <li><code>a fundamental solution</code>: 근본적인 해결책 (단수 주어이므로 관계대명사 뒤 동사도 단수 <code>allows</code>)</li>
+            <li><code>that allows everyone to park</code>: 주격 관계대명사절 + <code>allow + 목적어 + to부정사</code> (~가 ~할 수 있게 해주다)</li>
             <li><code>instead of + [동명사 ~ing]</code>: "~하는 대신에"</li>
           </ul>
         </div>
@@ -632,7 +761,7 @@
       <div class="qa-item">
         <div class="q-title">Q13. <code>Let's keep the sound on on our phones.</code>에서 왜 <code>on</code>이 두 번 나오고, <code>on</code>이 부사라면 생략해도 되지 않나? (5형식 보어 원리)</div>
         <div class="a-body">
-          <p><strong>해석:</strong> "우리 휴대폰 벨소리(소리)를 켜 두자!"</p>
+          <p><strong>해석:</strong> "휴대폰 소리 켜 두자!"</p>
           <ul>
             <li><strong>두 개의 <code>on</code>의 역할:</strong> 앞의 <code>on</code>은 <strong>"켜진 상태로"</strong>를 뜻하는 부사, 뒤의 <code>on</code>은 <strong>"~에서(전자기기)"</strong>를 뜻하는 전치사(<code>on our phones</code>)입니다.</li>
             <li><strong>왜 부사 <code>on</code>을 생략할 수 없을까? (5형식 목적격 보어):</strong> 부사가 문장을 꾸미는 수식어(거품)일 때는 생략 가능하지만, 이 문장은 <strong>5형식(<code>keep + 목적어 + 목적격 보어</code>)</strong>입니다. 보어 자리에는 명사·형용사·분사뿐만 아니라 <strong>'상태·위치'를 나타내는 부사</strong>도 들어갈 수 있으며, 이때 부사는 목적어(<code>the sound</code>)의 상태를 설명하는 <strong>필수 뼈대</strong>이므로 절대 뺄 수 없습니다!</li>
@@ -657,7 +786,7 @@
               <tr>
                 <td><code>jot down + [내용]</code></td>
                 <td><code>좓-다운</code> (/dʒɑːt/)</td>
-                <td><strong>(내가 보려고) 종이·수첩에 재빨리 받아 적다(Write).</strong> 놓고 간다는 뜻이 없으므로 뒤에 <code>on the car</code>를 쓰면 차 표면에 낙서한다는 어색한 뜻이 됨. (예: <code>Let's jot down the time we will be leaving.</code>)</td>
+                <td><strong>(내가 보려고) 종이·수첩에 재빨리 받아 적다(Write).</strong> 놓고 간다는 뜻이 없으므로 뒤에 <code>on the car</code>를 쓰면 차 표면에 낙서한다는 어색한 뜻이 됨. (예: <code>Let's jot down what time we'll be leaving.</code>)</td>
               </tr>
               <tr>
                 <td><code>leave a note + [장소]</code></td>
@@ -676,47 +805,54 @@
       </div>
     </section>
 
-    <!-- SECTION 6: STRESS & INTONATION -->
+    <!-- SECTION 7: STRESS & INTONATION -->
     <section class="card" id="sec-stress">
-      <h2>6. 원어민 강세 &amp; 억양 리듬 가이드</h2>
+      <h2>7. 원어민 강세 &amp; 억양 리듬 가이드</h2>
       <p style="margin-bottom: 12px; color: var(--text-muted);">빨간색 대문자 부분은 높고 강하게(<span class="stress-word">STRESS</span>), 화살표(↗/↘)는 호흡 끊기와 억양 방향을 나타냅니다.</p>
 
       <div class="stress-box">
-        <strong>① 구청 주차 앱 고려:</strong><br>
+        <strong>① 어쩔 수 없이 이중 주차 &amp; 전화 걱정:</strong><br>
+        So, we have <span class="stress-word">NO CHOICE</span> ↗ but to [버투] <span class="stress-word">DOU</span>ble <span class="stress-word">PARK</span>. ↘<br>
+        I'm <span class="stress-word">AL</span>ways <span class="stress-word">WOR</span>ried that ↗ I <span class="stress-word">MIGHT MISS</span> a <span class="stress-word">CALL</span> [미써 콜] ↗ <span class="stress-word">ASK</span>ing me to [애스킹 미러] <span class="stress-word">MOVE</span> my <span class="stress-word">CAR</span>. ↘
+      </div>
+
+      <div class="stress-box">
+        <strong>② 메모 남기기 &amp; 구청 주차 앱 고려:</strong><br>
+        I con<span class="stress-word">SID</span>ered ↗ <span class="stress-word">LEAV</span>ing a <span class="stress-word">NOTE</span> [리빙어 노트] on the <span class="stress-word">CAR</span> ↗ <span class="stress-word">SAY</span>ing what <span class="stress-word">TIME</span> I would be <span class="stress-word">LEAV</span>ing. ↘<br>
         I <span class="stress-word">AL</span>so con<span class="stress-word">SID</span>ered ↗ <span class="stress-word">US</span>ing the <span class="stress-word">DIS</span>trict <span class="stress-word">OFF</span>ice's <span class="stress-word">PARK</span>ing <span class="stress-word">APP</span>. ↘
       </div>
 
       <div class="stress-box">
-        <strong>② 수천억 원대 과태료:</strong><br>
-        I <span class="stress-word">HEARD</span> that ↗ <span class="stress-word">PARK</span>ing <span class="stress-word">FINES</span> ↗ a<span class="stress-word">MOUNT</span> to <span class="stress-word">HUN</span>dreds of <span class="stress-word">BIL</span>lions of <span class="stress-word">WON</span>. ↘
+        <strong>③ 수천억 원대 과태료:</strong><br>
+        I <span class="stress-word">HEAR</span> that ↗ <span class="stress-word">PARK</span>ing <span class="stress-word">FINES</span> ↗ a<span class="stress-word">MOUNT</span> to <span class="stress-word">HUN</span>dreds of <span class="stress-word">BIL</span>lions of <span class="stress-word">WON</span> each <span class="stress-word">YEAR</span>. ↘
       </div>
 
       <div class="stress-box">
-        <strong>③ 결론 문장 (4단 호흡 끊어 읽기):</strong><br>
-        It <span class="stress-word">AL</span>so <span class="stress-word">MAKES</span> me <span class="stress-word">THINK</span> that ↗ we should <span class="stress-word">THINK MORE</span> about fun-da-<span class="stress-word">MEN</span>tal so-<span class="stress-word">LU</span>tions ↗ that al-<span class="stress-word">LOW EV</span>-ery-one to <span class="stress-word">PARK</span> with-<span class="stress-word">OUT HAV</span>-ing to <span class="stress-word">WOR</span>-ry, ↗ in-<span class="stress-word">STEAD</span> of <span class="stress-word">SIM</span>-ply <span class="stress-word">IS</span>-su-ing <span class="stress-word">FINES</span>. ↘
+        <strong>④ 결론 문장 (4단 호흡 끊어 읽기):</strong><br>
+        It <span class="stress-word">AL</span>so <span class="stress-word">MAKES</span> me <span class="stress-word">THINK</span> that ↗ we should <span class="stress-word">THINK MORE</span> about a fun-da-<span class="stress-word">MEN</span>tal so-<span class="stress-word">LU</span>tion ↗ that al-<span class="stress-word">LOWS EV</span>-ery-one to <span class="stress-word">PARK</span> with-<span class="stress-word">OUT HAV</span>-ing to <span class="stress-word">WOR</span>-ry, ↗ in-<span class="stress-word">STEAD</span> of <span class="stress-word">SIM</span>-ply <span class="stress-word">IS</span>-su-ing <span class="stress-word">FINES</span>. ↘
       </div>
 
       <div class="stress-box">
-        <strong>④ 마무리 당부 (<code>on on</code> 강세 구분):</strong><br>
+        <strong>⑤ 대화문 핵심 (<code>on on</code> 강세 구분 &amp; <code>jot down</code>):</strong><br>
         Let's <span class="stress-word">KEEP</span> the <span class="stress-word">SOUND ON</span> ↗ on our <span class="stress-word">PHONES</span>. ↘<br>
-        <small>※ 첫 번째 <code>ON</code>(켜진 상태)에 강세를 주고, 두 번째 <code>on our</code>는 <code>어-나월</code>처럼 약하게 연음합니다.</small>
+        Let's <span class="stress-word">JOT DOWN</span> [잗 다운] ↗ what <span class="stress-word">TIME</span> we'll be <span class="stress-word">LEAV</span>ing. ↘
       </div>
     </section>
 
-    <!-- SECTION 7: PATTERNS & QUIZ -->
+    <!-- SECTION 8: PATTERNS & QUIZ -->
     <section class="card" id="sec-quiz">
-      <h2>7. OPIc AL 만능 패턴 &amp; 실전 영작 퀴즈 채점</h2>
+      <h2>8. OPIc AL 만능 패턴 &amp; 실전 영작 퀴즈 채점</h2>
 
-      <h3 style="margin-bottom: 10px; font-size: 1.08rem; color: #0f172a;">[A] OPIc AL 실전 치트키 패턴</h3>
+      <h3>[A] OPIc AL 실전 치트키 패턴</h3>
       <ul style="margin-left: 20px; margin-bottom: 20px;">
-        <li><code>consider + [동명사 ~ing]</code>: ~하는 것을 고려해 보다 → <em>I considered leaving a note on the car.</em></li>
+        <li><code>have no choice but to + [동사원형]</code>: 어쩔 수 없이 ~하다 → <em>The parking lot was full, so we had no choice but to double park.</em></li>
+        <li><code>keep + [목적어] + on silent / sound on</code>: ~을 무음/소리 켜짐 상태로 두다 → <em>I keep my phone on silent during meetings.</em></li>
+        <li><code>consider + [동명사 ~ing]</code>: ~하는 것을 고려해 보다 → <em>I considered leaving a note on the windshield.</em></li>
         <li><code>amount to + [큰 금액/수량]</code>: ~에 달하다 → <em>The repair costs amounted to over a million won.</em></li>
-        <li><code>come up with + [해결책/정책]</code>: ~을 마련하다/떠올리다 → <em>We need to come up with a better parking policy.</em></li>
-        <li><code>It makes me think that we should + [동사원형]</code>: ~해야 한다는 생각이 들게 한다</li>
-        <li><code>keep + [특정 명사] + on / off</code>: ~을 켜 두다 / 꺼 두다 → <em>I always keep the sound on when I double park.</em></li>
+        <li><code>It makes me think that we should A, instead of simply B-ing.</code>: 단순히 B하기보다 A해야 한다는 생각이 든다</li>
       </ul>
 
-      <h3 style="margin-bottom: 12px; font-size: 1.08rem; color: #0f172a;">[B] 실전 상황 영작 퀴즈 &amp; 교정 피드백</h3>
+      <h3>[B] 실전 상황 영작 퀴즈 &amp; 교정 피드백</h3>
 
       <div class="quiz-card">
         <div class="quiz-q">Q1. "나는 몇 시에 차를 뺄 것인지를 적은 메모를 차에 남겨둘까 고민해 봤어요."</div>
